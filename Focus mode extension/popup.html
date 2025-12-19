@@ -1,0 +1,39 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Focus Mode</title>
+        <link rel="stylesheet" href="popup.css">
+
+    </head>
+    <body>
+        <div class="container">
+            <h1>
+              <i>  Focus Mode </i>
+            </h1>
+            <div class="input-group">
+                <input type="text" id="siteInput" placeholder="e.g : facebook.com">
+                <button id="addButton" class="btn-primary">Add Site</button>
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="subdomainCheckbox">
+                <label for="subdomainCheckbox">Block Subdomains (e.g : www.facebook.video.com)</label>
+            </div>
+            <h2>Block Sites</h2>
+            <ul id="blockedList" class="site-list"></ul>
+            <div class="toggle-group">
+                <label for="focusToggle">Focus Mode:</label>
+                <input type="checkbox" id="focusToggle" class="toggle-switch">
+            </div>
+            <div class="timer-group">
+                <label for="timerInput">Set Focus Time (minute):</label>
+                <input type="number" id="timerInput" min="1" placeholder="e.g:60" class="input-number">
+                <button id="startTimerButton" class="btn-secondary">Start Timer</button>
+
+            </div>
+            <p id="timerStatus" class="status-text"></p>
+            <button id="resetButton" class="btn-danger">Reset All (Clear list and turn off Focus Mode)</button>
+            <p id="statusMessage" class="status-text"></p>
+        </div>
+        <script src="popup.js" defer></script>
+    </body>
+</html>
